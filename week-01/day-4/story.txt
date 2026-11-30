@@ -4,3 +4,4 @@ I practiced making commits.
 I learned that Git can track changes.
 I am getting better at using Git every day.
 Git helps me understand the history of my project.
+I use git diff to see what has changed in my files.
