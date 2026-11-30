@@ -3,3 +3,4 @@ I learned how to create a repository.
 I practiced making commits.
 I learned that Git can track changes.
 I am getting better at using Git every day.
+Git helps me understand the history of my project.
