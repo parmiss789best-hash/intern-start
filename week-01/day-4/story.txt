@@ -1,0 +1,5 @@
+Today I started learning Git.
+I learned how to create a repository.
+I practiced making commits.
+I learned that Git can track changes.
+I am getting better at using Git every day.
