@@ -1,1 +1,5 @@
 .env
+.venv/
+
+.venv/
+check git check-ignore -q ../../../.venv/
