@@ -3,3 +3,5 @@
 
 .venv/
 check git check-ignore -q ../../../.venv/
+
+__pycache__/
