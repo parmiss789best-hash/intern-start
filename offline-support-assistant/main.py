@@ -26,8 +26,19 @@ def save_json(file_path, data):
     with open(file_path, "w", encoding="utf-8") as file:
         json.dump(data, file, indent=4, ensure_ascii=False)
 
-def search_faq(query, faq_data):
+def search_faq(query):
     query = query.strip().lower()
+
+    if not query:
+        return []
+
+    results = []
+
+        
+    for item in FAQ_DATA:
+def search_faq(query):
+    for item in faq_data:
+        query = query.strip().lower()
 
     if not query:
         return []
@@ -138,8 +149,7 @@ def process_command(command, faq_data, tickets):
             show_help()
             return
 
-        results = search_faq(argument, faq_data)
-
+        results = search_faq(argument)
         if not results:
             print("پاسخ مرتبط پیدا نشد؛ برای ثبت مشکل از report استفاده کنید")
             return

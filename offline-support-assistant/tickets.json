@@ -4,5 +4,17 @@
         "title": "Python installation problem",
         "description": "I cannot run Python from my terminal.",
         "status": "Open"
+    },
+    {
+        "id": 2,
+        "title": "Python installation issue",
+        "description": "I cannot run Python from my terminal.",
+        "status": "Open"
+    },
+    {
+        "id": 3,
+        "title": "Test ticket",
+        "description": "Testing ticket description",
+        "status": "Open"
     }
 ]
