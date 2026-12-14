@@ -1,0 +1,133 @@
+[
+    {
+        "id": 1,
+        "question": "What is a Python variable?",
+        "answer": "A variable is a name used to store a value in memory.",
+        "keywords": [
+            "python",
+            "variable",
+            "value"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "What is a Python function?",
+        "answer": "A function is a reusable block of code that performs a specific task.",
+        "keywords": [
+            "python",
+            "function",
+            "def",
+            "reusable"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "What does the return statement do?",
+        "answer": "The return statement sends a result back from a function.",
+        "keywords": [
+            "python",
+            "return",
+            "function",
+            "result"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "What is a Python list?",
+        "answer": "A list is an ordered and mutable collection of items.",
+        "keywords": [
+            "python",
+            "list",
+            "collection",
+            "mutable"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "What is a Python dictionary?",
+        "answer": "A dictionary stores data as key-value pairs.",
+        "keywords": [
+            "python",
+            "dictionary",
+            "dict",
+            "key",
+            "value"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "What does input do in Python?",
+        "answer": "The input function reads text entered by the user.",
+        "keywords": [
+            "python",
+            "input",
+            "user",
+            "terminal"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "What is JSON?",
+        "answer": "JSON is a text format used to store and exchange structured data.",
+        "keywords": [
+            "json",
+            "data",
+            "format",
+            "file"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "What is a Git repository?",
+        "answer": "A Git repository tracks files and their changes over time.",
+        "keywords": [
+            "git",
+            "repository",
+            "repo",
+            "version control"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "What does git add do?",
+        "answer": "The git add command stages changes for the next commit.",
+        "keywords": [
+            "git",
+            "add",
+            "staging",
+            "stage"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What is a Git commit?",
+        "answer": "A commit records a snapshot of staged changes.",
+        "keywords": [
+            "git",
+            "commit",
+            "snapshot"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "What does the pwd command do in Linux?",
+        "answer": "The pwd command displays the current working directory.",
+        "keywords": [
+            "linux",
+            "pwd",
+            "directory",
+            "path"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "What does the ls command do in Linux?",
+        "answer": "The ls command lists files and directories.",
+        "keywords": [
+            "linux",
+            "ls",
+            "files",
+            "directories"
+        ]
+    }
+]
